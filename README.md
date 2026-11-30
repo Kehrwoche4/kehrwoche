@@ -1,0 +1,2 @@
+# -kehrwoche
+Digitaler Kehrwochenplan
